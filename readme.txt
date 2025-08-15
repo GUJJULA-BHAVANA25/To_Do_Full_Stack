@@ -7,3 +7,5 @@ full stack project
 -->include a .gitignore file
 -->node_modules/ put this text in it 
 -->write schemas in db.js
+-->npm install express
+-->add user.js file
